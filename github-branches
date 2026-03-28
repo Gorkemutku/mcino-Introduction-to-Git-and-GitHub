@@ -1,0 +1,4 @@
+PS C:\Users\LENOVO\Desktop\UniCycle\mcino-Introduction-to-Git-and-GitHub>git branch -vv
+* bug-fix-revert 204ac4c Revert "Updated footer year to 2023"
+  bug-fix-typo   6849384 Updated footer year to 2023
+  main           6849384 [origin/main: ahead 1] Updated footer year to 2023

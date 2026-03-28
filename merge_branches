@@ -1,0 +1,5 @@
+-and-GitHub> git merge bug-fix-typo
+Updating ad95b0a..6849384
+Fast-forward
+ README.md | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)

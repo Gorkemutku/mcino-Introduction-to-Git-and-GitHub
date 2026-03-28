@@ -1,0 +1,33 @@
+StatusCode        : 200
+StatusDescription : OK
+Content           : {"id":1194136642,"node_id":"R_kgDORy0UQg" 
+                    ,"name":"mcino-Introduction-to-Git-and-Gi 
+                    tHub","full_name":"Gorkemutku/mcino-Intro 
+                    duction-to-Git-and-GitHub","private":fals 
+                    e,"owner":{"login":"Gorkemutku","id"...   
+RawContent        : HTTP/1.1 200 OK
+                    Vary: Accept,Accept-Encoding, Accept, X-R 
+                    equested-With
+                    X-GitHub-Media-Type: github.v3; format=js 
+                    on
+                    x-github-api-version-selected: 2022-11-28 
+                    Access-Control-Expose-Headers: ETag, Li.. 
+                    .
+Forms             : {}
+Headers           : {[Vary, Accept,Accept-Encoding, Accept, X 
+                    -Requested-With], [X-GitHub-Media-Type, g 
+                    ithub.v3; format=json], [x-github-api-ver 
+                    sion-selected, 2022-11-28], [Access-Contr 
+                    ol-Expose-Headers, ETag, Link, Location,  
+                    Retry-After, X-GitHub-OTP, X-RateLimit-Li 
+                    mit, X-RateLimit-Remaining, X-RateLimit-U 
+                    sed, X-RateLimit-Resource, X-RateLimit-Re 
+                    set, X-OAuth-Scopes, X-Accepted-OAuth-Sco 
+                    pes, X-Poll-Interval, X-GitHub-Media-Type 
+                    , X-GitHub-SSO, X-GitHub-Request-Id, Depr 
+                    ecation, Sunset]...}
+Images            : {}
+InputFields       : {}
+Links             : {}
+ParsedHtml        : mshtml.HTMLDocumentClass
+RawContentLength  : 21379
